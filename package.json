@@ -1,0 +1,14 @@
+{
+  "name": "tp17-json-xml-protobuf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "protobufjs": "7.6.6",
+    "xml-js": "1.6.11"
+  }
+}
